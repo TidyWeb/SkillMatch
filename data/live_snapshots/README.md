@@ -14,6 +14,7 @@ Each folder is one collection. The name is the date and time it ran.
 
 | Folder | What it is | Adverts collected | Adverts kept |
 |---|---|---:|---:|
+| `20261206_1600/` | Live collection from 6 December 2026 | 5,612 | 70 |
 | `20261205_1600/` | Live collection from 5 December 2026 | 5,589 | 67 |
 | `20261204_1518/` | Live collection from 4 December 2026 | 5,637 | 67 |
 | `20261203_0807/` | Live collection from 3 December 2026 | 5,678 | 70 |
