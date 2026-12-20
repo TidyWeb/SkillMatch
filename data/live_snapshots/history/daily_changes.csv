@@ -547,3 +547,12 @@ run_id,run_date,source,new,gone,still_live,completeness,comparable,days_listed_g
 20261220T124221072138Z,2026-12-20,remote_ok,29,29,70,complete,true,3.31,4;4;4;4;4;4;4;4;4;3;3;3;3;3;3;3;3;3;3;3;3;3;3;3;3;3;3;3;3
 20261220T124221072138Z,2026-12-20,we_work_remotely,6,6,93,complete,true,6.83,10;6;10;8;2;5
 20261220T124221072138Z,2026-12-20,workable,0,0,90,complete,true,0,
+20261220T172518412731Z,2026-12-20,ats,0,0,0,complete,true,0,
+20261220T172518412731Z,2026-12-20,curated,0,0,0,complete,true,0,
+20261220T172518412731Z,2026-12-20,cv_library,0,,0,incomplete,true,,
+20261220T172518412731Z,2026-12-20,greenhouse,0,0,64,complete,true,0,
+20261220T172518412731Z,2026-12-20,lever,0,0,88,complete,true,0,
+20261220T172518412731Z,2026-12-20,reed,4844,,134,incomplete,true,,
+20261220T172518412731Z,2026-12-20,remote_ok,4,4,95,complete,true,3.0,3;3;3;3
+20261220T172518412731Z,2026-12-20,we_work_remotely,2,2,97,complete,true,10.5,10;11
+20261220T172518412731Z,2026-12-20,workable,0,0,90,complete,true,0,
