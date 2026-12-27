@@ -610,3 +610,12 @@ run_id,run_date,source,new,gone,still_live,completeness,comparable,days_listed_g
 20261226T133032790638Z,2026-12-26,remote_ok,8,8,92,complete,true,3.0,3;3;3;3;3;3;3;3
 20261226T133032790638Z,2026-12-26,we_work_remotely,8,8,91,complete,true,9.0,16;3;2;16;2;7;16;10
 20261226T133032790638Z,2026-12-26,workable,0,0,86,complete,true,0,
+20261227T134351567471Z,2026-12-27,ats,0,0,0,complete,true,0,
+20261227T134351567471Z,2026-12-27,curated,0,0,0,complete,true,0,
+20261227T134351567471Z,2026-12-27,cv_library,0,,0,incomplete,true,,
+20261227T134351567471Z,2026-12-27,greenhouse,0,1,72,complete,true,10.0,10
+20261227T134351567471Z,2026-12-27,lever,0,0,78,complete,true,0,
+20261227T134351567471Z,2026-12-27,reed,4670,,127,incomplete,true,,
+20261227T134351567471Z,2026-12-27,remote_ok,8,8,92,complete,true,4.0,4;4;4;4;4;4;4;4
+20261227T134351567471Z,2026-12-27,we_work_remotely,6,6,93,complete,true,3.17,1;2;1;1;13;1
+20261227T134351567471Z,2026-12-27,workable,0,0,86,complete,true,0,
