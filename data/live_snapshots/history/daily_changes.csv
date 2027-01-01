@@ -655,3 +655,12 @@ run_id,run_date,source,new,gone,still_live,completeness,comparable,days_listed_g
 20261231T144554894920Z,2026-12-31,remote_ok,12,12,88,complete,true,7.5,8;8;8;8;8;8;7;7;7;7;7;7
 20261231T144554894920Z,2026-12-31,we_work_remotely,9,9,90,complete,true,3.89,8;2;1;2;8;3;1;2;8
 20261231T144554894920Z,2026-12-31,workable,3,3,90,complete,true,11.67,2;31;2
+20270101T151203300551Z,2027-01-01,ats,0,0,0,complete,true,0,
+20270101T151203300551Z,2027-01-01,curated,0,0,0,complete,true,0,
+20270101T151203300551Z,2027-01-01,cv_library,0,,0,incomplete,true,,
+20270101T151203300551Z,2027-01-01,greenhouse,0,3,65,complete,true,14.0,20;13;9
+20270101T151203300551Z,2027-01-01,lever,0,0,77,complete,true,0,
+20270101T151203300551Z,2027-01-01,reed,4656,,127,incomplete,true,,
+20270101T151203300551Z,2027-01-01,remote_ok,16,16,84,complete,true,8.0,8;8;8;8;8;8;8;8;8;8;8;8;8;8;8;8
+20270101T151203300551Z,2027-01-01,we_work_remotely,5,5,94,complete,true,7.6,1;1;22;7;7
+20270101T151203300551Z,2027-01-01,workable,0,0,93,complete,true,0,
